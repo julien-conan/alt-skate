@@ -1,0 +1,32 @@
+$TTL 3600
+@	IN SOA dns200.anycast.me. tech.ovh.net. (2025031803 86400 3600 3600000 300)
+        IN NS     ns200.anycast.me.
+        IN NS     dns200.anycast.me.
+        IN MX     1 smtp.google.com.
+        IN A     213.186.33.24
+        IN AAAA     2001:41d0:1:1b00:213:186:33:24
+    600 IN TXT     "v=spf1 include:mx.ovh.com ~all"
+        IN TXT     "google-site-verification=Uq8qJYL5YHa_kNIFX1SJ4u_Yn4MJ1KQnEHN555S_I9Q"
+    300 IN TXT     "brevo-code:af65d07fdd7ad07b75c4c421a697a896"
+_autodiscover._tcp        IN SRV     0 0 443 mailconfig.ovh.net.
+_dmarc    300 IN TXT     "v=DMARC1; p=none;"
+_dmarc        IN TXT     "v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com"
+_imaps._tcp        IN SRV     0 0 993 ssl0.ovh.net.
+_submission._tcp        IN SRV     0 0 465 ssl0.ovh.net.
+autoconfig        IN CNAME     mailconfig.ovh.net.
+brevo1._domainkey    300 IN CNAME     b1.alt-skate-fr.dkim.brevo.com.
+brevo2._domainkey    300 IN CNAME     b2.alt-skate-fr.dkim.brevo.com.
+ftp        IN CNAME     ftp.cluster013.ovh.net.
+imap        IN CNAME     ssl0.ovh.net.
+k2._domainkey    300 IN CNAME     dkim2.mcsv.net.
+k3._domainkey    300 IN CNAME     dkim3.mcsv.net.
+mail        IN CNAME     ssl0.ovh.net.
+ovhmo2261539-selector1._domainkey        IN CNAME     ovhmo2261539-selector1._domainkey.497471.ok.dkim.mail.ovh.net.
+ovhmo2261539-selector2._domainkey        IN CNAME     ovhmo2261539-selector2._domainkey.497470.ok.dkim.mail.ovh.net.
+pop3        IN CNAME     ssl0.ovh.net.
+smtp        IN CNAME     ssl0.ovh.net.
+www        IN A     213.186.33.24
+www        IN AAAA     2001:41d0:1:1b00:213:186:33:24
+www        IN TXT     "3|welcome"
+www        IN TXT     "l|fr"
+www.forum        IN AAAA     2001:41d0:1:1b00:213:186:33:24
